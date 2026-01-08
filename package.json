@@ -1,0 +1,26 @@
+{
+    "name": "react-storage-hooks",
+    "version": "1.0.0",
+    "description": "React hooks for localStorage and sessionStorage",
+    "main": "dist/index.js",
+    "module": "dist/index.esm.js",
+    "scripts": {
+        "build": "rollup -c",
+        "test": "jest"
+    },
+    "keywords": [
+        "react",
+        "hooks",
+        "localStorage",
+        "storage"
+    ],
+    "author": "Hazik Hussain",
+    "license": "MIT",
+    "peerDependencies": {
+        "react": ">=16.8.0"
+    },
+    "devDependencies": {
+        "react": "^18.2.0",
+        "rollup": "^4.0.0"
+    }
+}
